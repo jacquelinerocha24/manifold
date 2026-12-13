@@ -117,3 +117,4 @@ Type checking and proof scripting execute locally on your machine. No account or
 Manifold is a product of the Manifold Project. Windows is a trademark of Microsoft Corporation. Other product and library names are the property of their respective owners.
 
 <!-- m:28ffc5b681 -->
+
